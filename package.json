@@ -20,5 +20,7 @@
   "type": "module",
   "volta": {
     "node": "14.18.2"
-  }
+  },
+  "packageManager": "pnpm@10.33.0",
+  "repository": "https://github.com/beyonk/svelte-usetiful.git"
 }
