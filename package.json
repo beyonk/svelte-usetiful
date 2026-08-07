@@ -31,7 +31,7 @@
   "files": [
     "dist"
   ],
-"packageManager": "pnpm@11.0.0",
+  "packageManager": "pnpm@11.0.0",
   "repository": "https://github.com/beyonk/svelte-usetiful.git",
   "devEngines": {
     "runtime": {
