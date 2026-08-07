@@ -5,20 +5,20 @@ on:
     branches:
       - 'feature/by-*'
 
-permissions: {}
-
 jobs:
   canary:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - name: checkout
+        uses: actions/checkout@v5
 
-      - run: corepack enable
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: pnpm
+      - name: set up node and pnpm
+        run: |
+          corepack enable
+          pnpm i
 
-      - run: pnpm install
-      - run: pnpm package
-      - run: pnpm exec pkg-pr-new publish
+      - name: package
+        run: pnpm package
+
+      - name: publish canary
+        run: pnpm exec pkg-pr-new publish
