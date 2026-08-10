@@ -6,7 +6,7 @@
 
 ## Svelte Usetiful
 
-[![js-standard-style](https://img.shields.io/badge/code%20style-standard-brightgreen.svg)](http://standardjs.com) [![Svelte v3](https://img.shields.io/badge/svelte-v3-blueviolet.svg)](https://svelte.dev) [![publish](https://github.com/beyonk-adventures/svelte-usetiful/actions/workflows/publish.yml/badge.svg)](https://github.com/beyonk-adventures/svelte-usetiful/actions/workflows/publish.yml)
+[![js-standard-style](https://img.shields.io/badge/code%20style-standard-brightgreen.svg)](http://standardjs.com) [![Svelte v3](https://img.shields.io/badge/svelte-v5-blueviolet.svg)](https://svelte.dev) [![publish](https://github.com/beyonk-adventures/svelte-usetiful/actions/workflows/publish.yml/badge.svg)](https://github.com/beyonk-adventures/svelte-usetiful/actions/workflows/publish.yml)
 
 Svelte Product Tour using [Usetiful](https://www.usetiful.com/)
 
